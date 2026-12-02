@@ -1,11 +1,164 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio - Decio Matsuda</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decio Matsuda | Desenvolvedor</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1> Decio.dev </h1>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">Decio.dev</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#trajetoria">Trajetória</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Principal -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <span class="badge">Desenvolvedor de Software</span>
+        <h1>Portifólio de Decio Matsuda</h1>
+        <p class="subtitle">
+          Desenvolvedor com conhecimentos em Java, HTML, CSS e JavaScript, focado em construir soluções funcionais e organizar ideias através do código.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="section-title">Sobre Mim</h2>
+        <div class="card">
+          <p>
+            Sou desenvolvedor e empreendedor com foco em unir tecnologia, lógica de programação e validação de ideias para tirar projetos do papel.
+          </p>
+          <p>
+            Atualmente, dedico-me ao desenvolvimento de aplicações web e sistemas em Java, além de estruturar o projeto <strong>Joga Comigo!</strong>, voltado para experiências com jogos de tabuleiro modernos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Habilidades -->
+    <section id="habilidades" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Tecnologias e Conhecimentos</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Java</h3>
+            <p>Desenvolvimento back-end, lógica de programação e Programação Orientada a Objetos (POO).</p>
+          </div>
+          <div class="skill-card">
+            <h3>HTML5</h3>
+            <p>Estruturação semântica de páginas web e acessibilidade.</p>
+          </div>
+          <div class="skill-card">
+            <h3>CSS3</h3>
+            <p>Estilização moderna, layouts responsivos e design limpo.</p>
+          </div>
+          <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Interatividade no front-end e manipulação dinâmica do DOM.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Projetos (Baseada nos repositórios públicos do GitHub) -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <h2 class="section-title">Projetos no GitHub</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Papelaria</h3>
+              <span class="tag">JavaScript</span>
+            </div>
+            <p>Projeto voltado para catálogo/sistema de materiais para escola e escritório.</p>
+            <a href="https://github.com/papelaria" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Projeto Web 1</h3>
+              <span class="tag">HTML</span>
+            </div>
+            <p>Estruturação e desenvolvimento de páginas utilizando fundamentos da web.</p>
+            <a href="https://github.com/projetoweb1" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Hellokit</h3>
+              <span class="tag">CSS</span>
+            </div>
+            <p>Estudo e aplicação de estilos e layout com CSS.</p>
+            <a href="https://github.com/hellokit" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Aula 07</h3>
+              <span class="tag">CSS</span>
+            </div>
+            <p>Prática de estilização e componentes visuais em CSS.</p>
+            <a href="https://github.com/aula07" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Trajetória Anterior -->
+    <section id="trajetoria" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Experiência Anterior</h2>
+        <div class="card timeline-card">
+          <h3>Mágico Phantom — The Oriental Magic Show</h3>
+          <p class="role-meta">Carreira Artística Anterior</p>
+          <p>
+            Atuei profissionalmente como mágico sob o nome artístico <strong>Phantom</strong> integrando o grupo <strong>The Oriental Magic Show</strong>. Essa vivência desenvolveu habilidades sólidas de comunicação com o público, disciplina, criatividade e resolução de problemas sob pressão.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="section">
+      <div class="container contact-box">
+        <h2 class="section-title">Vamos Conversar?</h2>
+        <p>Estou disponível para oportunidades na área de desenvolvimento e parcerias em projetos de tecnologia.</p>
+        <div class="contact-actions">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Acessar github.com/deciomatsuda10
+          </a>
+          <button id="copy-github" class="btn btn-outline">Copiar link do GitHub</button>
+        </div>
+        <span id="copy-feedback" class="feedback-msg" aria-live="polite"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Decio Matsuda — Hospedado em deciomatsuda10.github.io</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
